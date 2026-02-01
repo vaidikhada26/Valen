@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+<source src="song.mp3">
+</audio>
+
+<!-- PAGE 1 -->
+<div class="page show" id="page1">
+<h1>Happy Valentine's Day <br>
+Meri Jannuuuu Manasviiii!<br>😽💖✨🎀💋</h1>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+
+<div id="balloons"></div>
+
+<div id="letters">
+<div class="card" onclick="openLetter()">💌</div>
+<div class="card" onclick="openLetter()">💌</div>
+<div class="card" onclick="openLetter()">💌</div>
+<div class="card" onclick="openLetter()">💌</div>
+</div>
+<button id="afterLetters" onclick="goQuestions()"
+>Next 😽
+</button>
+<button onclick="goBack(0)">⬅ Back</button>
+</div>
+<div class="page" id="page3">
+
+<h2>Answer honestly 💕</h2>
+
+<p>Do you love me?🥹💖🎀</p>
+<div class="qaBtns">
+<button onclick="yes(0,this)">Yes</button>
+<button onclick="noPage()">No</button>
+</div>
+
+<p>Will you be my Valentine?🌷🫶🏻🎀</p>
+<div class="qaBtns">
+<button onclick="yes(1,this)">Yes</button>
+<button onclick="noPage()">No</button>
+</div>
+
+<p>Will you marry me?💍🧎🏻🎀</p>
+<div class="qaBtns">
+<button onclick="yes(2,this)">Yes</button>
+<button onclick="noPage()">No</button>
+</div>
+<button onclick="goBack(1)">⬅ Back</button>
+</div>
+<div class="page" id="noPage">
+
+<h1>😠</h1>
+<p>Wapis jao…<br>YES karo😠😠🎀<br>Maar khani hai 👋🏻</p>
+
+<button onclick="goBack(2)">⬅ Back</button>
+
+</div>
+<div class="page" id="page4">
+
+<h1 class="finalText">I Love You 🫂💋💋💖🎀</h1>
+
+<p class="finalText delay1">You're my favourite person in the world jaanu!✨🎀</p>
+<p class="finalText delay2">Mai tumse sachme bohot pyar karta hu😽😽🎀</p>
+<p class="finalText delay3">Ab bas thankyou mat khena is sab ke liye 😎🤚🏻itna toh kar hi sakta hu mai tumhare liye jaan hai tu meriiii🫂✨🎀</p>
+<p class="finalText delay4">Ab ise close kar aur ek pyari sii chhummmiii de apne patiii ko 😽💋🎀</p>
+
+</div>
+<!-- LETTER MODAL -->
+<div id="letterBox">
+<div id="letterCard">
+<span onclick="closeLetter()">✖</span>
+
+<div id="textArea">
+<p id="letterText"></p>
+<div id="letterQuote"></div>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
